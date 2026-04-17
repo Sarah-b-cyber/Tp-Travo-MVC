@@ -1,0 +1,29 @@
+# PHP
+/vendor/
+/composer.lock
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+/.idea/
+/.vscode/
+
+# Logs
+*.log
+
+# Uploads and storage
+/storage/uploads/
+/public/storage/
+
+# OS temp
+*.tmp
+*.swp
+
+# PHPStorm
+*.iml
+
+# Environment
+.env
+.env.local
